@@ -10,7 +10,7 @@ part: 2
 categories: 
   - "concepts"
   - "upanishads"
-image: "/images/miscellaneous.jpeg"
+image: "/images/2026/chandogya-banyan-seed.jpg"
 ---
 
 In my [last post on the Kenopanishad]({% post_url general/2026-11-01-kenopanishad-beyond-the-known-and-the-unknown %}), I mused about how the intellect is a tool in the hands of the knower and cannot turn around and grasp the knower itself. I want to stay with the intellect a little longer, because there is another habit of the intellect that the Upanishads seem to have spotted thousands of years before we built our laboratories. The intellect loves to take things apart. <!--more-->
@@ -58,6 +58,8 @@ Look at what Uddalaka has made his son do. He has made him perform the intellect
 > *taṃ hovāca yaṃ vai somyaitam aṇimānaṃ na nibhālayasa etasya vai somyaiṣo'ṇimna evaṃ mahān nyagrodhas tiṣṭhati śraddhatsva somyeti*
 
 "My dear, that subtle essence which you cannot see - it is from that very essence that this great banyan tree stands. Have faith, my dear."
+
+![The subtle essence in the broken seed and the great banyan that stands from it](/images/2026/chandogya-banyan-seed.jpg)
 
 ## Where does the tree come from?
 
