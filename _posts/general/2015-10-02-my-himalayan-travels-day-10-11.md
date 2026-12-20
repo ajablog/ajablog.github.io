@@ -3,7 +3,10 @@ layout: post
 title: "My Himalayan Travels - Day 10 & 11"
 date: "2015-10-02"
 description: The way back with Rishikesh and Haridwar
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-10-11.html
+series: himalayan-2015
+part: 10
 categories: 
   - "himalayan-travels-2015"
   - "travel"

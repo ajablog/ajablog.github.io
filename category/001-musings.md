@@ -1,10 +1,6 @@
 ---
-layout: posts
+layout: redirect
 title: Some Religious Musings
-category: musings
-description: Random Musings on some religious concepts
-order: 1
-image: /images/miscellaneous.jpeg
+redirect_to: /category/reflections.html
+sitemap: false
 ---
-
-

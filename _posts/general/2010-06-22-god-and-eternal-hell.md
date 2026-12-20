@@ -3,7 +3,8 @@ layout: post
 title: "god and eternal hell"
 description: Is God compatible with Eternal punishment
 date: "2010-06-22"
-category: ethics
+category: reflections
+permalink: /concepts/ethics/2010/06/22/god-and-eternal-hell.html
 categories: 
   - "concepts"
 image: "/images/2010/eternal_hell.jpeg"

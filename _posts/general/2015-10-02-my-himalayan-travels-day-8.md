@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 8"
 date: "2015-10-02"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-8.html
+series: himalayan-2015
+part: 8
 description: Kalpeshwar Mahadev, Rudra Prayag, Nand Prayag and Adi Badri
 categories: 
   - "himalayan-travels-2015"

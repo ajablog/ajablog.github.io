@@ -2,7 +2,8 @@
 layout: post
 title: "Triveni Sangam"
 date: "2008-09-19"
-category: history
+category: reflections
+permalink: /history/2008/09/19/triveni-sangam.html
 description: The hidden meaning behind Triveni Sangam at Prayag?
 categories: 
   - "history"

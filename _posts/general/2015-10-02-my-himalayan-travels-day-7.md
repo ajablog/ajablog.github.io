@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 7"
 date: "2015-10-02"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-7.html
+series: himalayan-2015
+part: 7
 description: The small treks around Badrinath to Bamni Village, Neelkanth
 categories: 
   - "himalayan-travels-2015"

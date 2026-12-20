@@ -2,7 +2,10 @@
 layout: post
 title: "Madhya Maheshwar - June 2018 - Part 1"
 date: "2018-06-18"
-category: himalayan-travels-2018
+category: pilgrimages
+permalink: /himalayan-travels-2018/travel/2018/06/18/madhya-maheshwar-june-2018-part-1.html
+series: madhyamaheshwar-2018
+part: 1
 description: Dev Prayag, Kalimath and Ukhimath
 categories: 
   - "himalayan-travels-2018"

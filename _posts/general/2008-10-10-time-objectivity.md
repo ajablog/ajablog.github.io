@@ -2,7 +2,10 @@
 layout: post
 title: "Understanding time - Part I - Objectivity"
 date: "2008-10-10"
-category: time
+category: reflections
+permalink: /science/time/2008/10/10/time-objectivity.html
+series: understanding-time
+part: 1
 description: The objective view of time
 categories: 
   - "science"

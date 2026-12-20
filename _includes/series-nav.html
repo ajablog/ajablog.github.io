@@ -1,0 +1,18 @@
+{% if page.series %}
+{% assign series = site.data.series[page.series] %}
+{% assign series_posts = site.posts | where:"series",page.series | sort:"part" %}
+{% assign prev_part = page.part | minus: 1 %}
+{% assign next_part = page.part | plus: 1 %}
+{% assign prev_post = nil %}{% assign next_post = nil %}
+{% for p in series_posts %}
+  {% if p.part == prev_part %}{% assign prev_post = p %}{% endif %}
+  {% if p.part == next_part %}{% assign next_post = p %}{% endif %}
+{% endfor %}
+<nav class="series-nav">
+  <p class="series-meta">Part {{ page.part }} of {{ series_posts.size }} &middot; {% if category_page %}<a href="{{ category_page.url | relative_url }}#{{ page.series }}">{{ series.title | default: page.series }}</a>{% else %}{{ series.title | default: page.series }}{% endif %}</p>
+  <div class="series-links">
+    {% if prev_post %}<a class="series-prev" href="{{ prev_post.url | relative_url }}">&larr; {{ prev_post.title }}</a>{% else %}<span></span>{% endif %}
+    {% if next_post %}<a class="series-next" href="{{ next_post.url | relative_url }}">{{ next_post.title }} &rarr;</a>{% endif %}
+  </div>
+</nav>
+{% endif %}

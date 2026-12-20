@@ -3,7 +3,8 @@ layout: post
 title: On Advaita and Self Effacement
 description: Is anonymity valued in Hinduism?
 date: "2008-07-13"
-category: musings
+category: vedanta
+permalink: /musings/2008/07/13/hinduism-self-effacement.html
 image: "/images/2008/self-effacement.jpg"
 ---
 

@@ -1,10 +1,6 @@
 ---
-layout: posts
+layout: redirect
 title: History
-category: history
-description: On Historical &amp; Geological Concepts
-order: 3
-image: /images/history.jpeg
+redirect_to: /category/reflections.html
+sitemap: false
 ---
-
-

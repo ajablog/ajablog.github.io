@@ -3,7 +3,8 @@ layout: post
 title: "The God of Small Things.."
 description: How we can view God in mundane things
 date: "2010-01-27"
-category: musings
+category: reflections
+permalink: /concepts/musings/2010/01/27/the-god-of-small-things.html
 categories: 
   - "concepts"
 image: "/images/2010/small-things.jpeg"

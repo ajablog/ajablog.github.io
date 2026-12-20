@@ -3,7 +3,10 @@ layout: post
 title: "Kenopanishad - Beyond the known and the unknown"
 description: Questioning the knower before we try to know the Ultimate
 date: "2026-11-01"
-category: musings
+category: vedanta
+permalink: /concepts/upanishads/musings/2026/11/01/kenopanishad-beyond-the-known-and-the-unknown.html
+series: intellect
+part: 1
 categories: 
   - "concepts"
   - "upanishads"

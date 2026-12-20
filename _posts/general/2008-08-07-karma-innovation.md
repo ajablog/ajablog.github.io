@@ -4,7 +4,8 @@ title: Karma &amp; Innovation
 description: How innovation can help with Karma
 date: "2008-08-07"
 image: /images/2008/karma.png
-category: musings
+category: reflections
+permalink: /musings/2008/08/07/karma-innovation.html
 ---
 
 In this article, I wanted to discuss some excerpts from a speech that I gave recently to a small audience of people who are part of an innovation group in one of the companies I worked for.

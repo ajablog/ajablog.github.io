@@ -3,7 +3,10 @@ layout: post
 title: "Chandogya Upanishad - The banyan in the seed"
 description: What the intellect finds when it breaks open a seed, and what it misses
 date: "2026-11-19"
-category: musings
+category: vedanta
+permalink: /concepts/upanishads/musings/2026/11/19/chandogya-upanishad-the-banyan-in-the-seed.html
+series: intellect
+part: 2
 categories: 
   - "concepts"
   - "upanishads"

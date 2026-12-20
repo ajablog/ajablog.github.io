@@ -75,3 +75,13 @@
 		padding-top: 1.5em;
 		border-top: solid 1px _palette(border);
 	}
+
+	#comments .comments-note {
+		font-size: 0.85em;
+		opacity: 0.75;
+	}
+
+	#comments #cmtx_iframe {
+		width: 100%;
+		border: 0;
+	}

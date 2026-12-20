@@ -1,10 +1,6 @@
 ---
-layout: posts
+layout: redirect
 title: Time
-category: time
-description: Musings on time and how it affects us
-order: 4
-image: /images/time.jpeg
+redirect_to: /category/reflections.html
+sitemap: false
 ---
-
-

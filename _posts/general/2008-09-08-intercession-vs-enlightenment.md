@@ -2,7 +2,8 @@
 layout: post
 title: "Intercession vs. Enlightenment"
 date: "2008-09-08"
-category: musings
+category: reflections
+permalink: /concepts/musings/2008/09/08/intercession-vs-enlightenment.html
 description: Is there someone between us and God?
 categories: 
   - "concepts"

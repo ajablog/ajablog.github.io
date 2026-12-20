@@ -2,7 +2,8 @@
 title: "On the religious path of our ancestors"
 description: Following our ancestors seems to be more ingrained in us than we think
 date: "2015-05-03"
-category: musings
+category: reflections
+permalink: /concepts/musings/2015/05/03/on-the-religious-path-of-our-ancestors.html
 categories: 
   - "concepts"
 image: "/images/2015/noparents.jpeg"

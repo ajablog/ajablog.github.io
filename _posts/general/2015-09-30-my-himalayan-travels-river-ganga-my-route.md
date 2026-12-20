@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - River Ganga & My Route"
 date: "2015-09-30"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/09/30/my-himalayan-travels-river-ganga-my-route.html
+series: himalayan-2015
+part: 1
 description: The route and preparations
 categories: 
   - "himalayan-travels-2015"

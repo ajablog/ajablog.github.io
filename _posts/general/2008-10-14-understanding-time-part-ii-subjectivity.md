@@ -2,7 +2,10 @@
 layout: post
 title: "Understanding Time - Part II - Subjectivity"
 date: "2008-10-14"
-category: time
+category: reflections
+permalink: /science/time/2008/10/14/understanding-time-part-ii-subjectivity.html
+series: understanding-time
+part: 2
 description: How subjectivity seems to have crept into time
 categories: 
   - "science"

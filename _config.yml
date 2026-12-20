@@ -25,6 +25,13 @@ pinterest_url:
 slack_url:
 twitter_url: 
 
+# comments (Commentics, self-hosted on HostPapa). When url is set, it replaces giscus.
+# Point it at the folder that holds embed.js, with a trailing slash.
+commentics:
+  url: "https://comments.thekollurus.com/comments/"
+  # Always tell Commentics the live address, even on localhost, because it only accepts registered domains.
+  page_base: "https://ajablog.github.io"
+
 # comments (giscus - stored in GitHub Discussions on this repo)
 # Fill in category_id from https://giscus.app after enabling Discussions.
 # Comments stay hidden until category_id is set.
@@ -60,14 +67,10 @@ markdown: kramdown
 
 menus:
   - Home: "/"
-  - Musings: "/category/001-musings.html"
-  - Ethics: "/category/002-ethics.html"
-  - History: "/category/003-history.html"
-  - Time: "/category/004-time.html"
-  - Kedar And Badri: "/category/005-himalayan-travels-2015.html"
-  - Mada Maheshwar: "/category/006-himalayan-travels-2018.html"
-  - Kumbh 2025: "/category/007-kumbh-2025.html"
-  
+  - Vedanta: "/category/vedanta.html"
+  - Pilgrimages: "/category/pilgrimages.html"
+  - Reflections: "/category/reflections.html"
+
 
 sass:
   style: compressed

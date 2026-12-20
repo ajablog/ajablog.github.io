@@ -1,0 +1,16 @@
+# Series of posts. A post joins a series with `series: <id>` and `part: <n>` in its front matter.
+himalayan-2015:
+  title: Kedarnath and Badrinath - 2015
+  description: An eleven-day journey along the Ganga to Kedarnath, Tungnath, Badrinath and back
+madhyamaheshwar-2018:
+  title: Madhyamaheshwar - 2018
+  description: The trek to Madhyamaheshwar Mahadev, one of the Panch Kedars
+kumbh-2025:
+  title: Maha Kumbh - 2025
+  description: Ayodhya, Prayagraj, Kashi, Sarnath and Gaya during the Maha Kumbh
+understanding-time:
+  title: Understanding Time
+  description: Time seen objectively, subjectively and through the eyes of Vedanta
+intellect:
+  title: The Upanishads and the Intellect
+  description: What the intellect can know, what it misses, and the knower behind it

@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 4"
 date: "2015-10-02"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-4.html
+series: himalayan-2015
+part: 4
 description: At the Kedar temple and Bhairavnath
 categories: 
   - "himalayan-travels-2015"

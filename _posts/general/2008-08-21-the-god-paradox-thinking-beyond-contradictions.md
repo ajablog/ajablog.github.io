@@ -4,7 +4,8 @@ title: "The God Paradox - Thinking beyond contradictions"
 descripton: Is God a necessity?
 date: "2008-08-21"
 image: "/images/2008/god.jpeg"
-category: musings
+category: reflections
+permalink: /musings/2008/08/21/the-god-paradox-thinking-beyond-contradictions.html
 ---
 
 The earliest thinkers of this world were overwhelmed by the Universe. In the absence of theories that explained the workings of the cosmos, they had to resort to concocting Divine beings with sweeping powers. Most of the happenings of the Universe were attributed to supernatural beings and phenomena. These beings were conceived to have mighty powers. Some thinkers felt that these beings to be constantly appeased lest they perpetrate all kinds of untold horrors on lesser mortals like ourselves. So the earliest thinkers conceived religions with mighty Gods and demons. But they also realized that there is a compassionate side to the Universe. We do face adversity but we do have things that easen our hardship. These "benovolent" things were also Gods. Hence Gods in short had two facets - the benovolent side and the malevolent side. Be that as it may, duality was always ingrained in most of these beliefs. There is God and there is the rest of us. <!--more-->

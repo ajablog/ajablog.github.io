@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 3"
 date: "2015-10-01"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/01/my-himalayan-travels-day-3.html
+series: himalayan-2015
+part: 3
 description: On Triyugi Narayan, Gaurikund and the long walk to Kedarnath. 
 categories: 
   - "himalayan-travels-2015"

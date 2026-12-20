@@ -1,4 +1,23 @@
-{% if site.giscus.category_id and site.giscus.category_id != "" %}
+{% comment %}
+  Comments. Commentics (self-hosted on thekollurus.com) takes over once
+  site.commentics.url is set in _config.yml; until then giscus is used.
+{% endcomment %}
+{% if site.commentics.url and site.commentics.url != "" %}
+<section id="comments" class="comments">
+  <h3 class="major">Comments</h3>
+  <p class="comments-note">No sign-in needed. Comments are checked for spam, and any that look suspicious wait for approval before they appear.</p>
+  <script>
+    var commentics_config = {
+      'identifier': {{ page.url | jsonify }},
+      'reference' : {{ page.title | jsonify }},
+      'url'       : {{ page.url | prepend: site.commentics.page_base | jsonify }}
+    };
+  </script>
+  <div id="commentics"></div>
+  {% comment %} embed.js finds its own address from this tag, so it must load without async/defer. {% endcomment %}
+  <script src="{{ site.commentics.url }}embed.js"></script>
+</section>
+{% elsif site.giscus.category_id and site.giscus.category_id != "" %}
 <section id="comments" class="comments">
   <h3 class="major">Comments</h3>
   <script src="https://giscus.app/client.js"

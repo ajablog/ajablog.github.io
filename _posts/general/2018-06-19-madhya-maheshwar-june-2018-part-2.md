@@ -2,7 +2,10 @@
 layout: post
 title: "Madhya Maheshwar - June 2018 - Part 2"
 date: "2018-06-19"
-category: himalayan-travels-2018
+category: pilgrimages
+permalink: /himalayan-travels-2018/travel/2018/06/19/madhya-maheshwar-june-2018-part-2.html
+series: madhyamaheshwar-2018
+part: 2
 description: Ransi, Bantoli, Gaundhar and the trek upto Mada Maheshwar
 categories: 
   - "himalayan-travels-2018"

@@ -3,7 +3,8 @@ layout: post
 title: "on morality and religion..."
 description: How Morality and religion seem to go hand in hand
 date: "2010-06-20"
-category: ethics
+category: reflections
+permalink: /ethics/2010/06/20/on-morality-and-religion.html
 categories: 
   - "ethics"
 image: "/images/2010/morality.jpeg"

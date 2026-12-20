@@ -2,7 +2,10 @@
 layout: post
 title: "Kumbh - Prayagraj"
 date: "2025-02-24"
-category: kumbh-2025
+category: pilgrimages
+permalink: /kumbh-2025/travel/2025/02/24/prayagraj.html
+series: kumbh-2025
+part: 2
 description: Kumbh Yatra - Prayagraj Snan
 categories: 
   - "kumbh-2025"

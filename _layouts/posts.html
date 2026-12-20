@@ -1,37 +1,39 @@
 ---
 layout: default
 ---
+{% assign posts = site.posts | where:"category",page.category %}
+{% assign series_ids = posts | map:"series" | compact | uniq %}
+{% assign singles = posts | where_exp:"p","p.series == nil" %}
 <!-- Wrapper -->
 <section id="wrapper">
   <header>
     <div class="inner">
-      <a href="{{ relative_url }}"><h2>{{ page.title }}</h2></a>
-      <p>{{ page.description }} </p>
+      <h2>{{ page.title }}</h2>
+      <p>{{ page.description }}</p>
     </div>
   </header>
   <!-- Content -->
   <div class="wrapper">
     <div class="inner">
-      {% assign posts = site.posts | where:"category",page.category | sort:"order"  %}
-      {% for post in posts %}
-      {% if post.title != 404 %}
-      {% if post.category == page.category %}
-        {% assign is_alt = forloop.index | modulo:2 %}
-        {% capture alt %}{% if is_alt == 0 %} alt{% endif %}{% endcapture %}
-        <!-- each-post-in-category -->
-          <section id="post-{{ forloop.index }}" class="wrapper{{ alt }} spotlight style{{ forloop.index }}">
-          <div class="inner">
-            <a href="{{ post.url | relative_url }}" class="image"><img src="{{ post.image }}" alt="" /></a>
-              <div class="content">
-              <h2 class="major">{{ post.title }}</h2>
-              <p>{{ post.description }}</p>
-              <a href="{{ post.url | relative_url }}" class="special">Learn more</a>
-              </div>
-            </div>
-          </section>
-      {% endif %}
-      {% endif %}
+      {% for sid in series_ids %}
+      {% assign s = site.data.series[sid] %}
+      {% assign sposts = posts | where:"series",sid | sort:"part" %}
+      <section class="series-group" id="{{ sid }}">
+        <h2 class="major">{{ s.title | default: sid }}</h2>
+        {% if s.description %}<p class="series-description">{{ s.description }} &middot; {{ sposts.size }} parts</p>{% endif %}
+        <div class="post-cards">
+          {% for post in sposts %}{% include post-card.html post=post %}{% endfor %}
+        </div>
+      </section>
       {% endfor %}
+      {% if singles.size > 0 %}
+      <section class="series-group">
+        {% if series_ids.size > 0 %}<h2 class="major">{{ page.singles_title | default: "Other posts" }}</h2>{% endif %}
+        <div class="post-cards">
+          {% for post in singles %}{% include post-card.html post=post %}{% endfor %}
+        </div>
+      </section>
+      {% endif %}
     </div>
   </div>
 </section>

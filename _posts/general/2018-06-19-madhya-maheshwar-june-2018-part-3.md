@@ -2,7 +2,10 @@
 layout: post
 title: "Madhya Maheshwar - June 2018 - Part 3"
 date: "2018-06-19"
-category: himalayan-travels-2018
+category: pilgrimages
+permalink: /himalayan-travels-2018/travel/2018/06/19/madhya-maheshwar-june-2018-part-3.html
+series: madhyamaheshwar-2018
+part: 3
 description: Mada Maheshwar Mahadev, Buda Maheshwar and the trek back to Ransi
 categories: 
   - "himalayan-travels-2018"

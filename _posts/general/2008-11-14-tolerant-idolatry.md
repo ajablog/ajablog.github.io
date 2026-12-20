@@ -2,7 +2,8 @@
 layout: post
 title: "Tolerant Idolatry and Polytheism"
 date: "2008-11-14"
-category: musings
+category: reflections
+permalink: /concepts/musings/2008/11/14/tolerant-idolatry.html
 description: How Idolatory and Polytheism seem to be more tolerant
 categories: 
   - "concepts"

@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 6"
 date: "2015-10-02"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-6.html
+series: himalayan-2015
+part: 6
 description: Joshirmath, Badrinath &amp; Mana
 categories: 
   - "himalayan-travels-2015"

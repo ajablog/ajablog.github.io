@@ -2,7 +2,10 @@
 layout: post
 title: "Kumbh - Ayodhya"
 date: "2025-02-23"
-category: kumbh-2025
+category: pilgrimages
+permalink: /kumbh-2025/travel/2025/02/23/kumbh-ayodhya.html
+series: kumbh-2025
+part: 1
 description: Kumbh Yatra - Jai Sri Ram
 categories: 
   - "kumbh-2025"

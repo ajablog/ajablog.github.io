@@ -2,7 +2,10 @@
 layout: post
 title: "My Himalayan Travels - Day 9"
 date: "2015-10-02"
-category: himalayan-travels-2015
+category: pilgrimages
+permalink: /himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-9.html
+series: himalayan-2015
+part: 9
 description: Dev Prayag &amp; Rishikesh
 categories: 
   - "himalayan-travels-2015"

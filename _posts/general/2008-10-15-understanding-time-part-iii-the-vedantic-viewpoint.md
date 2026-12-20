@@ -2,7 +2,10 @@
 layout: post
 title: "Understanding Time - Part III - The Vedantic Viewpoint"
 date: "2008-10-15"
-category: time
+category: reflections
+permalink: /science/time/2008/10/15/understanding-time-part-iii-the-vedantic-viewpoint.html
+series: understanding-time
+part: 3
 description: The vedantic view of time
 categories: 
   - "science"
