@@ -14,7 +14,7 @@ image: "/images/2018/kalimath-circular-sanctum.jpg"
 order: 1
 ---
 
-Madhya Maheshwar is the place where Shiva's Madhya or belly is said to have surfaced when the Pandavas were on his trail to seek forgiveness for killing their cousins. It is supposed to be the fourth temple in the Pancha Kedar trek. I had already visited Kedarnath, Tungnath and Kalpeshwar Mahadev as part of a previous piligrimage. Details of that trek have already been elaborated [elsewhere in this blog](http://www.thekollurus.com/rblog/2015/09/30/my-himalayan-travels-river-ganga-my-route/). But that was in 2015 and now it is 2018. So the hankering to go back to the midst of the king of the mountains started afresh. It propelled me to make my plans and drove me to pack all the necessary stuff.
+Madhya Maheshwar is the place where Shiva's Madhya or belly is said to have surfaced when the Pandavas were on his trail to seek forgiveness for killing their cousins. It is supposed to be the fourth temple in the Pancha Kedar trek. I had already visited Kedarnath, Tungnath and Kalpeshwar Mahadev as part of a previous piligrimage. Details of that trek have already been elaborated [elsewhere in this blog](/himalayan-travels-2015/travel/2015/09/30/my-himalayan-travels-river-ganga-my-route.html). But that was in 2015 and now it is 2018. So the hankering to go back to the midst of the king of the mountains started afresh. It propelled me to make my plans and drove me to pack all the necessary stuff.
 
 Initially, the journey took me via Haridwar, Rishikesh and Dev Prayag where again I was stunned by the contrasting colours between the waters of the Bhagirathi and Alakananda. Look at the green colours of Bhagirathi and the muddy like waters of the Alakananda river as they converge in Dev Prayag to form the mighty Ganga.
 
@@ -23,7 +23,7 @@ Initially, the journey took me via Haridwar, Rishikesh and Dev Prayag where agai
 
 ## Kalimath
 
-To reach Madhya Maheshwar, you need to first reach Ukhimath. Ukhimath, [as was stated before,](http://www.thekollurus.com/rblog/2015/10/01/my-himalayan-travels-day-5/) is named after Usha, the daughter of Banasura.
+To reach Madhya Maheshwar, you need to first reach Ukhimath. Ukhimath, [as was stated before,](/himalayan-travels-2015/travel/2015/10/02/my-himalayan-travels-day-5.html) is named after Usha, the daughter of Banasura.
 
 Ukhimath is the winter seat for the five shrines of Pancha Kedar. Before reaching Ukhimath, I wanted to make a small detour to Kalimath which branches from the Kedar route at Gupt Kashi. The route to Kalimath is entirely by road with less than five minutes walk to the temple. It is an awesome route that crosses the Mandakini and has nice descent and ascent on the other side. It crosses a picturesque valley, goes across the noisy Mandakini and starts ascending on the other side.[![](/images/2018/kalimath-road-along-valley.jpg)](/images/2018/kalimath-road-along-valley.jpg)
 

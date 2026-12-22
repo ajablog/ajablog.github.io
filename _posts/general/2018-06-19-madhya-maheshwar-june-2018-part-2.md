@@ -56,7 +56,7 @@ From Gaundhar, we descend a little to goto the confluence of the Madhya Maheshwa
 
 These little rivulets converge and run off together to join forces with the energetic Mandakini that emerges from the laps of Kedarnath. Crossing the Martyendra Ganga near Bantoli can be thought of as probably one of the lowest altitude points in the trail. From there on, the trail ascends relentlessly. It is walkable at all places but does not have supporting rails for the most part. There are 5 to 10m of supporting rails followed by endless walk in the open. The only purpose the rails is to give the sense of distance as you look at the never ending mountains.
 
- [![](images/me-on-trail.jpg)](http://www.thekollurus.com/rblog/wp-content/uploads/2018/06/me-on-trail.jpg)
+[![](/images/2018/me-on-trail.jpg)](/images/2018/me-on-trail.jpg)
 
 The trail moves wearily forward with seemingly endless ascent for hours on end. I trudged along for at least 6 to 7 hours from Bantoli with no end in sight. The problem is that there are absolutely no markings that allow you to fathom the end of the trail. It keeps moving on and on with apparently no end. You get dwarfed by huge mountains, stunning waterfalls and your body protesting about the high altitude and endless upward climb.[![](/images/2018/huge-mountains.jpg)](/images/2018/huge-mountains.jpg)
 
