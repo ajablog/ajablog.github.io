@@ -2,8 +2,9 @@
 layout: post
 title: "Mundaka Upanishad - The boat and the far shore"
 description: An Upanishad that files the Vedas under the lower knowledge, and what Hofstadter might have made of it
+date: "2026-12-28"
 category: vedanta
-permalink: /vedanta/:year/:month/:day/mundaka-upanishad-the-boat-and-the-far-shore.html
+permalink: /vedanta/2026/12/28/mundaka-upanishad-the-boat-and-the-far-shore.html
 series: intellect
 part: 4
 categories: 
