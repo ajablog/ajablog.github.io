@@ -15,7 +15,9 @@ layout: default
   <div class="wrapper">
     <div class="inner">
       {% include series-nav.html %}
+      <div class="post-body">
       {{ content }}
+      </div>
       {% include series-nav.html %}
       {% if page.comments != false %}{% include comments.html %}{% endif %}
     </div>

@@ -42,8 +42,8 @@ The detour that we have gone into is fundamental to the establishment of the Ved
 > तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।  
 > तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५ ॥
 >
-> *tad ejati tan naijati tad dūre tad v antike |*  
-> *tad antar asya sarvasya tad u sarvasyāsya bāhyataḥ ||*
+> *tad ejati tan naijati tad dūre tad v antike \|*  
+> *tad antar asya sarvasya tad u sarvasyāsya bāhyataḥ \|\|*
 
 which can be approximately translated to
 

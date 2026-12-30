@@ -22,8 +22,8 @@ The *Vivekachudamani*, which tradition attributes to Adi Shankara, has an answer
 > न गच्छति विना पानं व्याधिरौषधशब्दतः ।  
 > विनापरोक्षानुभवं ब्रह्मशब्दैर्न मुच्यते ॥ ६२ ॥
 >
-> *na gacchati vinā pānaṃ vyādhir auṣadha-śabdataḥ |*  
-> *vināparokṣānubhavaṃ brahma-śabdair na mucyate ||*
+> *na gacchati vinā pānaṃ vyādhir auṣadha-śabdataḥ \|*  
+> *vināparokṣānubhavaṃ brahma-śabdair na mucyate \|\|*
 
 "A disease does not go away merely because we utter the name of the medicine without drinking it. And nobody is freed merely by the word Brahman, without direct experience."
 
@@ -74,8 +74,8 @@ There is a verse, traditionally recited along with the Dakshinamurthy Stotram, w
 > चित्रं वटतरोर्मूले वृद्धाः शिष्या गुरुर्युवा ।  
 > गुरोस्तु मौनं व्याख्यानं शिष्यास्तु छिन्नसंशयाः ॥
 >
-> *citraṃ vaṭataror mūle vṛddhāḥ śiṣyā gurur yuvā |*  
-> *guros tu maunaṃ vyākhyānaṃ śiṣyās tu chinnasaṃśayāḥ ||*
+> *citraṃ vaṭataror mūle vṛddhāḥ śiṣyā gurur yuvā \|*  
+> *guros tu maunaṃ vyākhyānaṃ śiṣyās tu chinnasaṃśayāḥ \|\|*
 
 "How strange! Under the banyan tree the disciples are old and the teacher is young. The teacher's silence is his explanation, and the disciples' doubts are cut away."
 

@@ -28,8 +28,8 @@ So far, so good. Most of us would nod at this and assume that we know which book
 > अथ परा यया तदक्षरमधिगम्यते ॥
 >
 > *tatrāparā ṛgvedo yajurvedaḥ sāmavedo'tharvavedaḥ*  
-> *śikṣā kalpo vyākaraṇaṃ niruktaṃ chando jyotiṣam iti |*  
-> *atha parā yayā tad akṣaram adhigamyate ||*
+> *śikṣā kalpo vyākaraṇaṃ niruktaṃ chando jyotiṣam iti \|*  
+> *atha parā yayā tad akṣaram adhigamyate \|\|*
 
 "Of these, the lower is the Rig Veda, the Yajur Veda, the Sama Veda, the Atharva Veda, phonetics, ritual, grammar, etymology, metre and astronomy. And the higher is that by which the Imperishable is reached."
 

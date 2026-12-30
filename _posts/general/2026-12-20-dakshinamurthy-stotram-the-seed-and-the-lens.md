@@ -27,9 +27,9 @@ The first three verses of the hymn deal with where the universe comes from. Here
 > तस्मै श्रीगुरुमूर्तये नम इदं श्रीदक्षिणामूर्तये ॥
 >
 > *bījasyāntar ivāṅkuro jagad idaṃ prāṅ nirvikalpaṃ punaḥ*  
-> *māyā-kalpita-deśa-kāla-kalanā-vaicitrya-citrīkṛtam |*  
+> *māyā-kalpita-deśa-kāla-kalanā-vaicitrya-citrīkṛtam \|*  
 > *māyāvīva vijṛmbhayaty api mahāyogīva yaḥ svecchayā*  
-> *tasmai śrī-guru-mūrtaye nama idaṃ śrī-dakṣiṇāmūrtaye ||*
+> *tasmai śrī-guru-mūrtaye nama idaṃ śrī-dakṣiṇāmūrtaye \|\|*
 
 In my own rendering:
 
