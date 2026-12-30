@@ -31,6 +31,8 @@ Vedanta has a precise word for this kind of symbol. A name or an image on which 
 
 As cultured human beings, we must stop spewing venom at other people's beliefs and gloating over the perceived superiority of our own. That is the true spirit of egalitarianism that we flatter ourselves we possess. Isn't it? If so, we have to grant different people the right to their own names for God, and their own ways of worshipping him.
 
+![Three ladders rise towards one light labelled infinite reality (Brahman), standing on a carved image, a holy book marked Om and a chalkboard reading 2 + 3 = 5, while a man at the foot raises a stone to throw at the image: different ladders, same summit, none may cast the first stone](/images/2026/tolerant-idolatry-ladders.jpg)
+
 This is why I believe polytheism has a built-in reason to be tolerant. Polytheists have not always lived up to it, of course. Pagan Rome persecuted the early Christians, and Hindus have had their own quarrels between the followers of Shiva and those of Vishnu. But a belief that already accepts many forms of the Divine has far less reason to insist that everybody else's form is false. The Bhagavad Gita (7.21) puts it beautifully: whatever form a devotee chooses to worship with faith, it is God himself who makes that faith steady.
 
 In fact, this idea can be extended beyond believers to agnostics and atheists as well. They too have their anchors, whether they call them Reason, Nature, Humanism or the laws of physics, and they too have every right to hold them and to argue for them. So a true humanist would recognise the validity of all symbols, both physical and conceptual. He would have no trouble conceding that Jesus Christ has as much right to inspire people to Christianity as Bertrand Russell does to argue for rationalism.
@@ -43,7 +45,7 @@ The finest example of this ability is in mathematics, where we associate a symbo
 
 Exactly the same argument applies to religion. All the symbols that we associate with God are needed for our spiritual journey, but they have to be let go of eventually, as we approach enlightenment. In my post on the [Mundaka Upanishad](/vedanta/2026/12/28/mundaka-upanishad-the-boat-and-the-far-shore.html) I called them a boat. We cannot cross the river without one, but it would be silly to go on sitting in it after it has touched the far bank. So let us not belittle the symbol before we get there.
 
-![Three ladders rise towards one light labelled infinite reality (Brahman), standing on a carved image, a holy book marked Om and a chalkboard reading 2 + 3 = 5, while a man at the foot raises a stone to throw at the image: different ladders, same summit, none may cast the first stone](/images/2026/tolerant-idolatry-ladders.jpg)
+![A river of life (saṃsāra) carrying symbols, with two boats labelled symbols (pratīka) beached on the far bank of direct realisation (anubhava): a monk has stepped out and walks away smiling, while a man loaded with belongings still sits rowing on dry land beside a sign saying far bank, step out here](/images/2026/tolerant-idolatry-boat.jpg)
 
 And all of you out there who seek refuge in your own symbols, your own sacred places, your own name for God, your own embodiment of Goodness, your belief in Science, in humanism, ethics and what have you - far be it from you to cast the first stone!
 
