@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "On morality and religion"
-description: Does morality need religion, or the fear of God?
+description: Whatever our reasons for being moral, no one has a monopoly on morality
 date: "2010-06-20"
 category: reflections
 permalink: /ethics/2010/06/20/on-morality-and-religion.html
@@ -26,6 +26,8 @@ I am in good company here. Einstein argued in his 1930 essay [Religion and Scien
 
 Vedanta has its own way of looking at this, and I should be careful how I put it. Our own scriptures are not free of rules and threats either; the Puranas describe hells in gruesome detail. Our tradition explains this through *adhikāra*, the fitness or readiness of the seeker. The Puranas speak to one kind of *adhikārī*, for whom clear rules, and the fear of breaking them, may be exactly what keeps a life on track. The Upanishads speak to another. The Isha Upanishad (verse 6) says that one who sees all beings in the Self, and the Self in all beings, hates no one. And the Bhagavad Gita (6.32) says that the highest yogi is one who looks on the joy and the sorrow of every being as he would look on his own. I don't want to say that one is better than the other, because then I would be falling into the very trap that this post is about, which is looking down on whatever does not suit me. The Gita itself (3.26) asks the wise not to unsettle the understanding of those who are still attached to action. Speaking only for myself, when I see that the one who suffers in front of me is not really different from me, nobody needs to threaten me into being kind. That, to me, is what morality really is.
 
-In most of our minds, humility is one of the most important virtues. Decrying other people's beliefs goes against humility in every respect. And by judging yourself to be the only one entitled to morality, you commit the biggest sin of all - self-deification. Seen in this light, everyone has the potential to proclaim himself a prophet.
+So where does all this leave us? Each of us may have our own reasons for being moral. One person holds back from harm because his scripture tells him to, another because he sees himself in the one in front of him, and another because his conscience and his reason tell him to, without any God at all. Each of us benefits from the knowledge that suits us, in keeping with our *adhikāra*. That is fine. We cross the line only when we claim that our way is the only way, and that those who got there by another road have no right to be called moral. And this cuts both ways. The atheist who sneers that only a fool needs God to be good is making exactly the same mistake as the believer who says that an atheist cannot be good at all.
+
+In most of our minds, humility is one of the most important virtues. Claiming exclusivity for our own knowledge, be it religious or not, goes against humility in every respect. And by judging yourself to be the only one entitled to morality, you commit the biggest sin of all - self-deification. Seen in this light, everyone has the potential to proclaim himself a prophet.
 
 Comments and discussions are welcome.
