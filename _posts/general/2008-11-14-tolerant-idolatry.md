@@ -7,7 +7,7 @@ permalink: /concepts/musings/2008/11/14/tolerant-idolatry.html
 description: How idolatry and polytheism seem to be more tolerant
 categories: 
   - "concepts"
-image: "/images/2008/breakidols.jpeg"
+image: "/images/2026/tolerant-idolatry-ladders.jpg"
 ---
 
 *First written in November 2008 and revised in December 2026.*
@@ -41,7 +41,11 @@ There is an innate human tendency to associate things. Similes and metaphors are
 
 The finest example of this ability is in mathematics, where we associate a symbol (2, for example) with the abstract idea of two. We do all kinds of algebraic trickery with the symbol and expect the real world to behave the same way. And voilà, it does! 2 + 3 = 5, and if we take two apples and add three more to the pile, we do have five apples. But we should still remember that we are working with symbols, not with apples, when we add 2 and 3 to get 5. The same thing happens in physics. We derive all kinds of esoteric equations from accepted axioms and expect reality to follow suit, and for the most part it does. But as we push further, we keep discovering where the symbols fall short of reality. Newton's law of gravitation, wonderful as it is, had to give way to Einstein's general relativity, and with it we learnt that the space we live in is not the flat space of Euclid's geometry, even though Euclid's geometry is still perfectly good mathematics.
 
-Exactly the same argument applies to religion. All the symbols that we associate with God are needed for our spiritual journey, but they have to be let go of eventually, as we approach enlightenment. In my post on the [Mundaka Upanishad](/vedanta/2026/12/28/mundaka-upanishad-the-boat-and-the-far-shore.html) I called them a boat. We cannot cross the river without one, but it would be silly to go on sitting in it after it has touched the far bank. So let us not belittle the symbol before we get there. And all of you out there who seek refuge in your own symbols, your own sacred places, your own name for God, your own embodiment of Goodness, your belief in Science, in humanism, ethics and what have you - far be it from you to cast the first stone!
+Exactly the same argument applies to religion. All the symbols that we associate with God are needed for our spiritual journey, but they have to be let go of eventually, as we approach enlightenment. In my post on the [Mundaka Upanishad](/vedanta/2026/12/28/mundaka-upanishad-the-boat-and-the-far-shore.html) I called them a boat. We cannot cross the river without one, but it would be silly to go on sitting in it after it has touched the far bank. So let us not belittle the symbol before we get there.
+
+![Three ladders rise towards one light labelled infinite reality (Brahman), standing on a carved image, a holy book marked Om and a chalkboard reading 2 + 3 = 5, while a man at the foot raises a stone to throw at the image: different ladders, same summit, none may cast the first stone](/images/2026/tolerant-idolatry-ladders.jpg)
+
+And all of you out there who seek refuge in your own symbols, your own sacred places, your own name for God, your own embodiment of Goodness, your belief in Science, in humanism, ethics and what have you - far be it from you to cast the first stone!
 
 Om Shanti Shanti Shanti
 
