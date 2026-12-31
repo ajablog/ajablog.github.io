@@ -3,7 +3,7 @@ layout: post
 title: Karma &amp; Innovation
 description: How can we do the same work for a hundred years and still be happy?
 date: "2008-08-07"
-image: /images/2008/karma.png
+image: /images/2026/karma-innovation-craftsman.jpg
 category: reflections
 permalink: /musings/2008/08/07/karma-innovation.html
 ---
@@ -39,6 +39,8 @@ But there is a catch. It is very easy to fall in love with our own innovations. 
 > All this, whatever moves in this moving world, is pervaded by the Lord. Enjoy it by letting go; do not covet, for whose is wealth anyway? (verse 1)
 
 So we should enjoy our work and our innovations, but by letting go of them, not by clutching at them. Nothing belongs to us, not even our best ideas. The innovator who can cheerfully let go of yesterday's innovation, and of the credit for it, and even of the one that failed, is free to make the next one. That, I think, is how action stops clinging to us, as the second verse promises. The work is done, it is enjoyed, and it is offered up, and we move on to doing it better.
+
+![Four panels of one craftsman's life. As a boy he carves a simple wooden wheel; as a young man he builds a geared box while the wheel floats away as light; in middle age he builds a brass armillary sphere while the geared box drifts off; as an old man he lets the sphere dissolve into stars as he shapes a glowing new model of the atom](/images/2026/karma-innovation-craftsman.jpg)
 
 This at least is my interpretation of these two stanzas. So folks! innovate and be happy - and don't get attached to your innovations either!
 
