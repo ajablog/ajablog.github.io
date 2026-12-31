@@ -36,4 +36,6 @@ And the poor fellow behind me who did not get a spot? Perhaps God was simply giv
 
 So perhaps it is not God's JD that needs a line about the little things. It is ours.
 
+(I wrote about a cousin of this idea from a startup's point of view, focusing on the solution rather than on the revenue, in [Business Model vs. Revenue Model](https://itmusings.com/business-model-vs-revenue-model/) on my tech blog.)
+
 Comments and discussions are welcome.
