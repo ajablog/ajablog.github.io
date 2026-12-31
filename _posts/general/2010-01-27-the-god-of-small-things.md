@@ -7,7 +7,7 @@ category: reflections
 permalink: /concepts/musings/2010/01/27/the-god-of-small-things.html
 categories: 
   - "concepts"
-image: "/images/2010/small-things.jpeg"
+image: "/images/2026/god-of-small-things-parking.jpg"
 ---
 
 *First written in January 2010 and revised in December 2026.*
@@ -31,6 +31,8 @@ And yet I don't want to give up on my original point, that God belongs in the sm
 > Whatever you do, whatever you eat, whatever you offer in sacrifice, whatever you give and whatever austerity you practise, O son of Kunti, do it as an offering to me. (9.27)
 
 So bringing God into the small things does not mean asking him to sort them out for us. It means offering them to him - the drive, the queue, the fifteen-minute wait in the basement, and the parking spot too, if it comes. And God is not far away to begin with. The Isha Upanishad opens by saying that all this is pervaded by the Lord (*īśā vāsyam idaṃ sarvam*), and that must surely include the basement of Hyderabad Central Mall, with or without a free spot.
+
+![Two panels in a mall basement car park. On the left, a giant divine hand breaks through the ceiling and points a beam of light at one empty spot for a lucky driver, while the drivers around him look on in dismay. On the right, the same basement is covered in sacred patterns, and a smiling driver holds a lotus out of his car window as an offering, with no spot in sight](/images/2026/god-of-small-things-parking.jpg)
 
 And the poor fellow behind me who did not get a spot? Perhaps God was simply giving him the time to chant one more round of his favourite mantra. 🙃
 
