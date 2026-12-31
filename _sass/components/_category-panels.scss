@@ -76,6 +76,62 @@
 		}
 	}
 
+	/* Reading guide: a full-width feature panel, picture beside the text */
+	#categories .guide-panel {
+		grid-column: 1 / -1;
+		flex-direction: row;
+		align-items: center;
+		border: solid 1px rgba(232, 184, 109, 0.35);
+
+		&:hover {
+			transform: none;
+			box-shadow: none;
+		}
+
+		.guide-image {
+			flex: 0 0 45%;
+			border-bottom: 0;
+			background: #0a0c0f;
+
+			img {
+				display: block;
+				width: 100%;
+				height: auto;
+			}
+		}
+
+		.category-body {
+			padding: 2em 2.5em;
+
+			h2 {
+				margin: 0 0 0.6em 0;
+
+				a {
+					border-bottom: 0;
+				}
+			}
+
+			.special {
+				margin-top: 0.5em;
+			}
+		}
+
+		@include breakpoint(medium) {
+			flex-direction: column;
+
+			.guide-image {
+				flex-basis: auto;
+				width: 100%;
+			}
+		}
+
+		@include breakpoint(small) {
+			.category-body {
+				padding: 1.5em;
+			}
+		}
+	}
+
 	/* Recent: spans the full width of the grid, above the category panels */
 	#categories .recent-panel {
 		grid-column: 1 / -1;
