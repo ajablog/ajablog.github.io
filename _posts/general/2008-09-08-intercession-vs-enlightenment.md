@@ -7,7 +7,7 @@ permalink: /concepts/musings/2008/09/08/intercession-vs-enlightenment.html
 description: Prophets, Gurus and whether anyone can be awakened on our behalf
 categories: 
   - "concepts"
-image: "/images/2008/prophet.jpeg"
+image: "/images/2026/intercession-vs-awakening.jpg"
 ---
 
 *First written in September 2008 and revised in December 2026.*
@@ -58,7 +58,7 @@ Shankara says this very bluntly in the Vivekachudamani (verse 51 in most edition
 
 And the Buddha says much the same in the Dhammapada (276): the effort has to be made by you, the Buddhas only show the way.
 
-In my original post I also said that the Guru cannot be equated with God. That was wrong, and the tradition says the very opposite. The Taittiriya Upanishad asks the student to treat the teacher as God (*ācāryadevo bhava*), the Shvetashvatara Upanishad (6.23) says that its truths shine for one who has the same supreme devotion to the Guru as to God, and most of us have recited "Guru Brahma, Guru Vishnu". So how does this square with the Guru not being able to intercede? I think the Dakshinamurthy Stotram answers it beautifully, as I tried to show in [the seed, the lens and the noumenon](/vedanta/2026/12/20/dakshinamurthy-stotram-the-seed-and-the-lens.html). The Guru is revered as God because, in the end, the Guru is nothing but our own Self. He is not a third party standing between us and God, lobbying on our behalf. There is nobody in between to intercede, because there are not two to begin with. And this reverence comes after the testing, not instead of it.
+In my original post I also said that the Guru cannot be equated with God. I would put that a little more carefully now, because the tradition does hold the Guru in the very highest reverence. The Shvetashvatara Upanishad (6.23) says that its truths shine for one who has the same supreme devotion to the Guru as to God, and most of us have recited "Guru Brahma, Guru Vishnu". So how does this square with the Guru not being able to intercede? I think the Dakshinamurthy Stotram answers it beautifully, as I tried to show in [the seed, the lens and the noumenon](/vedanta/2026/12/20/dakshinamurthy-stotram-the-seed-and-the-lens.html). The Guru is revered as God because, in the end, the Guru is nothing but our own Self. He is not a third party standing between us and God, lobbying on our behalf. There is nobody in between to intercede, because there are not two to begin with. And this reverence comes after the testing, not instead of it.
 
 The Guru is still necessary, as the Mundaka says. But as I wrote in [the boat and the far shore](/vedanta/2026/12/28/mundaka-upanishad-the-boat-and-the-far-shore.html), even the boat has to be left behind once we reach the other shore.
 
@@ -67,6 +67,8 @@ Eastern religions also admit of many Gurus, and the same Guru is not for everyon
 ## The Heaven Concept
 
 Heaven is the Utopia of many religions, the place where believers go to dwell for all eternity, and the intercessor pleads with God to pave their way there. Salvation in this picture is a bit like a pardon from a judge, and a pardon can be pleaded for by somebody else. But in Advaita the ultimate objective is to "understand" our oneness with God, so that duality is no longer perceived. This state is called by various names such as Moksha, Nirvana or Enlightenment, and it is more like waking up from a dream than like being let off by a judge. Nobody can wake up from a dream on your behalf, however much they love you. They can only shake you. (I tried to describe the difference between knowing about something and knowing it directly in [Anubhava - the map is not the taste](/vedanta/2026/12/29/anubhava-the-map-is-not-the-taste.html).)
+
+![Two panels. On the left, salvation by intercession: a nervous man waits on a bench by the heavenly gate while an advocate in a wig reads out a plea for pardon before an empty judge's seat. On the right, liberation by awakening: under a tree at dawn, a Guru lays a hand on a sleeping young man and points him towards the sunrise and a sign reading the path ahead](/images/2026/intercession-vs-awakening.jpg)
 
 Hence there cannot be an interceding personality who can do this on behalf of the seeker. Once duality is gone, there is no "separate entity" left, distinct from oneself, who could have done it. Even the Guru, as a person outside us, vanishes the moment we are enlightened. This, in my view, is the fundamental difference between intercession and enlightenment.
 
