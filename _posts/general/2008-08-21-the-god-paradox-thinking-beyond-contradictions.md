@@ -57,6 +57,8 @@ Monotheists believe that there is just one God, whereas polytheists assert that 
 
 On the other hand, a polytheist sees the underlying unity between the different manifestations of God. In that sense the polytheist is actually a monotheist, since he recognises that whatever form God takes, he is the same. This is just what Yājñavalkya was saying. I am aware of polytheists who think that every miracle or natural law requires a new God - as if doing too many things is too much of a burden for one God.
 
+![Foo God vs. Bar God: two men argue across a low wall beneath one bright light, one holding a single sign reading Foo God (the only one!) and the other a bundle of signs reading Bar God, Baz God and Foo God, while an owl on the wall sits beside a sign saying same light, different labels](/images/2026/foo-god-vs-bar-god.jpg)
+
 ### Atheists and Agnostics
 
 An agnostic is not committed to an opinion about God. He will say that God may or may not exist, but that this makes no difference to him as a person. The atheist, on the other hand, thinks that the idea of God creates more confusion in people's minds, and so chooses to say that God does not exist.
