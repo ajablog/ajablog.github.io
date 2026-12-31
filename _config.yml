@@ -70,6 +70,7 @@ menus:
   - Vedanta: "/category/vedanta.html"
   - Pilgrimages: "/category/pilgrimages.html"
   - Reflections: "/category/reflections.html"
+  - Reading guide: "/reading-guide.html"
 
 
 sass:
